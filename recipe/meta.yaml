@@ -1,5 +1,5 @@
 {% set name = "wavyopen" %}
-{% set version = "0.7.0" %}
+{% set version = "0.7.2" %}
 {% set python_min = "3.12" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: ac19ff9d34921d611f79753109fc92ba8c06e4b6c28240300624c87ef257742f
+  sha256: 3af50df12a4b745fa208653993ca6ff51fb8dc24ecc6fdc6330fc6f67ac64c9b
 
 build:
   noarch: python
